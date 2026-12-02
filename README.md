@@ -165,6 +165,7 @@ SN_TARGET=aarch64-unknown-linux-gnu  bash scripts/build-native.sh
 | 内容 | 位置 |
 | --- | --- |
 | 详细功能清单、解析规则、测试基线、迭代流程 | [AGENTS.md](AGENTS.md) |
+| 会话交接上下文与后续接手方式 | [CONTEXT.md](CONTEXT.md) |
 | 反馈渠道与开发约定 | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | 版本变更 | [CHANGELOG.md](CHANGELOG.md) |
 | 安全问题（请勿公开 Issue） | [SECURITY.md](SECURITY.md) |
